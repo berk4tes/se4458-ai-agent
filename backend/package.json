@@ -1,0 +1,17 @@
+{
+  "name": "se4458-ai-agent-backend",
+  "version": "1.0.0",
+  "description": "AI Agent backend: Express chat server + MCP tool server + API gateway to midterm airline API",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "node-fetch": "^2.7.0",
+    "openai": "^4.67.3"
+  }
+}
