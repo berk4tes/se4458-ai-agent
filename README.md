@@ -158,7 +158,7 @@ _Placeholder — add screenshots of the chat UI here._
 
 ## Demo video
 
-_Placeholder — add YouTube / Drive link here._
+[Watch the demo on Google Drive](https://drive.google.com/file/d/1aXhHrSiA-xvOUt-5U5BvCeLa_mi87xLB/view?usp=sharing)
 
 ---
 
